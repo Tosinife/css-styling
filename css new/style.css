@@ -1,0 +1,60 @@
+p {
+    font-family: Arial, 
+    sans-serif ;
+}
+
+h1 {
+    font-size: 40px;
+    text-align: center;
+}
+
+li {
+    font-weight: bold;
+   /* text-align: center;*/
+}
+
+.bottom-p{
+    text-align:justify;
+}
+/* to comment on css, you use/* to opem and close your comment */
+
+.decor{
+    text-decoration: line-through;
+}
+
+h2{
+    letter-spacing: 2px;
+}
+.line{
+    word-spacing: 5px;
+}
+
+.top-div{
+    width: 200px;
+    height: 100px;
+    border: 8px solid blue;
+    padding-left: 30px;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+    margin-left: 50px;
+    margin-top: 50px;
+}
+/*both border syles are the same. the top has the width color and style on the same line instead of splittingg like the other one 
+same as padding*/
+/* padding controls space inside the border while margin contrls the space outside the border*/
+
+.bottom-div{
+    width: 200px;
+    height: 100px;
+    border-width: 5px;
+    border-color: brown;
+    border-style: dotted;
+    padding: 30px 20px 20px 50px;
+    margin:10px 20px 40px 100px;
+}
+/*note that the shorthand for padding and margin goes in a clockwise direction: top right bottom and left*/
+
+.para{
+    padding: 10px 20px;
+    border:4px dashed purple ;
+}

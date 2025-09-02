@@ -1,0 +1,38 @@
+.container{
+    border: 3px solid black;
+    display:flex;
+    flex-direction: row;
+}
+/*display flex changes the direction of your item from vertical to horizontal*/ 
+.flex-item{
+    padding: 10px;
+    color: white;
+}
+
+.item-1{
+    background-color: red;
+}
+
+.item-2{
+    background-color: orange;
+}
+
+.item-3{
+    background-color: yellow;
+}
+
+.item-4{
+    background-color: green;
+}
+
+.item-5{
+    background-color: blue;
+}
+
+.item-6{
+    background-color: indigo;
+}
+
+.item-7{
+    background-color: violet;
+}

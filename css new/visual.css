@@ -1,0 +1,27 @@
+.div1{
+    width: 300px;
+    height: 100px;
+    border: 3px solid black;
+}
+/*h1{
+    color: brown;
+    background-color: azure;
+}
+
+.different{
+    color: blue;
+    background-color: red;
+}
+
+.new{
+    background-image: url("image/pexels-thatguycraig000-1563356.jpg");
+    height: 200px;
+}*/
+
+.div2{
+    width: 300px;
+    height: 100px;
+    border: 3px solid red;
+    padding: 30px;
+    box-sizing: border-box;
+}

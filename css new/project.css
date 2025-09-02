@@ -1,0 +1,42 @@
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.card-container{
+    border: 2px  solid black;
+    width: fit-content;
+    height: max-content;
+    text-align: center;
+    size: 600px;
+    margin: auto;
+
+}
+img{
+    width: 100%;
+    height: 300px;
+}
+
+.name{
+    font-size: 20px;
+    padding-left: 0px 10px;
+    
+}
+
+.title {
+    font-size: 10px;
+    color: rgb(92, 90, 90);
+}
+
+.company{
+    font-size: 18px;
+    color: rgb(10, 221, 151);
+}
+
+.button{
+    margin-top: 30px;
+    color: white;
+    background-color: black;
+    width: 100%;
+    padding-top: 10px 0px;
+    border: none;
+}
+/*you dont repeat your padding i.e top bottom etc, instead you write one and include the value*/
